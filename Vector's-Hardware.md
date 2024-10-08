@@ -1,0 +1,18 @@
+- CPU: Qualcomm APQ8009
+  - Essentially an MSM8909 (Qualcomm Snapdragon 210), just without an MDSP.
+     - Technically, it's actually missing the ADSP, and the MDSP is repurposed as the ADSP. Strange.
+  - 4 Cores
+  - Cortex-A7
+- GPU: Adreno 304
+  - Some experiments exist, but the current code doesn't use this.
+- Storage: 4GB
+  - The system partition is 896MB, though built images usually end up around 600MB.
+  - The data partition is 
+- RAM: 512 MB DDR3
+- Body MCU: STM32F030
+- Sensors:
+  - 4 mics
+  - Capacitive touch sensor
+  - VL53L0X ToF sensor
+  - Each motor has a hall effect sensor
+=
