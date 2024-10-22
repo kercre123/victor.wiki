@@ -1,5 +1,3 @@
-I may as well also make another helpful pinned message explaining the stuff we have and what we can do with it.
-
 ## **What has been leaked:**
 1. `victor` (https://github.com/kercre123/victor)
   - Contains the code that makes Vector Vector. vic-anim, vic-engine, etc. Everything in his `/anki` folder. Updated all the way up until 2.0.1.6076 (latest).
@@ -23,7 +21,7 @@ I may as well also make another helpful pinned message explaining the stuff we h
 2. Deploy this code to an OSKR or dev unlocked bot.
 - We CANNOT modify the code on a regular production bot just yet.
 ## **Description of the keys:**
-(use this message as a guide: https://discord.com/channels/527874754342944770/573889163070537750/1295809431979819150)
+(use this page as a guide: [Chain of Security](/Chain-of-Security))
 - `qtipri.encrypted.key` - used to prod-sign the bootloader so a prod ABOOT can load it
 - `ota_prod.key` - used to sign the manifest.ini in an OTA update file
 - These are both password protected.
