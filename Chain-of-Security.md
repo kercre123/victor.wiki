@@ -4,8 +4,8 @@ Vector's chain of security looks like this (in this order):
 2. **SBL** - initializes some hardware, checks ABOOT against a built-in key (prod)
 3. **ABOOT** - checks the Linux boot partition's signing against a built-in key (prod).
   - on a dev or OSKR bot, this will also append `anki.dev` to the kernel cmdline to let ramfs know to not initialize dm-verity
-4. **boot_<slot>** - contains the Linux kernel and ramfs, sets up dm-verity and makes sure the system partition hasn't been modified
-5. **system_<slot>** - vector go beep boop
+4. **boot_\<slot\>** - contains the Linux kernel and ramfs, sets up dm-verity and makes sure the system partition hasn't been modified
+5. **system_\<slot\>** - vector go beep boop
 
 (there are two boot slots for OTA updates, ABOOT handles that. `a`, `b` (or `f`, for recovery))
 
