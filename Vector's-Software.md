@@ -28,3 +28,13 @@ processor’s secret key). This file system can only be read by the MPU that cre
   - note that `master` has many more patches
 - prod recoveryfs dump: https://wire.my.to/RECOVERYFS.bin.gz
 - ASLR is enabled (1), there is no NX bit
+
+## `victor`
+- Originally a fork of `cozmo`
+- Everything is C++, except for a couple Go programs and a couple Python scripts
+- `vic-engine`: Vision, behavior
+- `vic-anim`: Audio processing, showing animations, text to speech
+- `vic-robot`: Abstracts communication with the bodyboard and IMU
+- `vic-switchboard`: BLE stuff
+- `vic-gateway`: SDK stuff
+- `vic-cloud`: Handles sending voice, jdocs, and token requests to the cloud
