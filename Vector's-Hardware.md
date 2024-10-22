@@ -15,4 +15,3 @@
   - Capacitive touch sensor
   - VL53L0X ToF sensor
   - Each motor has a hall effect sensor
-=
