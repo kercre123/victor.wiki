@@ -1,0 +1,1 @@
+Right now, Vector can only be unlocked by replacing the CPU. See [unlocking-vector](https://github.com/kercre123/unlocking-vector) for more details.
