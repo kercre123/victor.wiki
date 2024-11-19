@@ -1,0 +1,27 @@
+Compared to 2.0.1.6078 (DDL's latest), this code:
+
+- Includes SocialPresence
+  - Anki-created PR which was never merged
+  - Seems to be a subsystem which tracks user-involved events, and uses that information to detect whether he should implant himself into a situation.
+- Includes a fixed loosepixel animation
+- Includes "unintentional performances" and "intentional performances"
+  - Another Anki-created PR which was never merged
+  - I don't know exactly what this entails, but it makes him do the binaryeyes and tangram animations on his own sometimes.
+- Fixes an EMR reading bug
+  - In the original code, the LCD drawing code would read the EMR partition upon **every single LCD draw** (30 times per second). This seems to have caused I/O weirdness.
+    - It reads the EMR partition for the hardware model version. Vector 1.0 and 2.0 screens are different, and the code must adjust for that.
+  - I made it so it only reads on LCD init.
+- Uses the snowboy wakeword engine
+  - It will likely not work well with your voice at first, but now you can train it yourself (:8080)!
+  - Default is "hey vector" still, but you can train it to be something else.
+- Includes `wired`
+  - "Wire Daemon"
+  - A special webserver program (at :8080) which is where custom wake word training happens, and allows you to set the CPU/RAM frequency profile.
+  - This is added as part of the OTA creation, so you can only easily use it if you have a WireOS OTA installed.
+- Fetches dependencies from git repos
+- Uses a Docker builder, so it can build (targeting Vector) on any x86_64 Linux machine
+- Gamma correction
+  - His camera now has much less trouble with brightly lit objects
+- Rainbow eyes
+  - If chosen, his eyes will always cycle through all the hues
+  - (this can be chosen in :8888/demo.html)
