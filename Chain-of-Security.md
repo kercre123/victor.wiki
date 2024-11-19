@@ -3,7 +3,7 @@ Vector's chain of security looks like this (in this order):
 1. **PBL** - code in the CPU which starts comms with the flash and loads the SBL. It will only load a correctly signed SBL which matches the key hash in the qfuses.
 2. **SBL** - initializes some hardware, checks ABOOT against a built-in key (prod)
 3. **ABOOT** - checks the Linux boot partition's signing against a built-in key (prod).
-  - on a dev or OSKR bot, this will also append `anki.dev` to the kernel cmdline to let ramfs know to not initialize dm-verity
+   - on a dev or OSKR bot, this will also append `anki.dev` to the kernel cmdline to let ramfs know to not initialize dm-verity
 4. **boot_\<slot\>** - contains the Linux kernel and ramfs, sets up dm-verity and makes sure the system partition hasn't been modified
 5. **system_\<slot\>** - vector go beep boop
 
@@ -11,7 +11,7 @@ Vector's chain of security looks like this (in this order):
 
 When a bot is unlocked, the only thing that changes is the ABOOT partition. The new ABOOT partition includes a new key to check the boot partition against. Keys exist for dev, prod, and OSKR (and Cozmo 2.0).
 
-The only thing we can create with the OSKR bootloader password is a boot partition which an OSKR ABOOT can launch. This doesn't matter because DDL already signed unlocked ones.
+The only thing we can create with the OSKR boot image password is a boot image which an OSKR ABOOT can launch. This doesn't matter because DDL already signed unlocked ones.
 
 As for unlock OTAs, a usual OTA contains these files:
 
