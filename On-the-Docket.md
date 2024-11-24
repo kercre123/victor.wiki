@@ -1,0 +1,10 @@
+- Custom Wake Word training enhancements
+  - Add wake word guidelines to :8080
+  - Add a way to change sensitivity
+- Fix animations
+  - Binaryeyes
+  - Tangram
+  - Loosepixel
+  - Timer
+- Figure out why he sometimes refuses to go on the charger, despite being right in front of it
+- Ability to customize sound bank (?)
