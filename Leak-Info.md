@@ -22,12 +22,12 @@
 - We CANNOT modify the code on a regular production bot just yet.
 ## **Description of the keys:**
 (use this page as a guide: [Chain of Security](Chain-of-Security))
-- `qtipri.encrypted.key` - used to prod-sign the bootloader so a prod ABOOT can load it
+- `qtipri.encrypted.key` - used to prod-sign the boot image so a prod ABOOT can load it
 - `ota_prod.key` - used to sign the manifest.ini in an OTA update file
 - These are both password protected.
 ## **Password details:**
 - We know that Anki used 1Password to generate and store the keys.
-- We know the password used to sign an OSKR bootloader:
+- We know the password used to sign an OSKR boot image:
 ```
 annul-burl-zq-flew-hack-owe-phil-triton-pk
 ```
