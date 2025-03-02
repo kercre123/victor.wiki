@@ -3,6 +3,7 @@ Compared to 2.0.1.6078 (DDL's latest), this code:
 - Includes SocialPresence
   - Anki-created PR which was never merged
   - Seems to be a subsystem which tracks user-involved events, and uses that information to detect whether he should implant himself into a situation.
+- More normal-looking eyes on Vector 2.0
 - Includes a fixed loosepixel animation
 - Includes "unintentional performances" and "intentional performances"
   - Another Anki-created PR which was never merged
